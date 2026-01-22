@@ -1,0 +1,7 @@
+Name: YOUR NAME HERE
+Matric Number: YOUR MATRIC NUMBER HERE
+Machine Learning Algorithm Used: Logistic Regression (Multiclass)
+Model Persistence Method Used: Joblib (.pkl)
+
+Live URL of the Hosted Application: PASTE YOUR LIVE URL HERE
+GitHub Repository Link: "https://github.com/olliegerald/WineCultivar_Project_Okwuokenye_Olise_Gerald_23CG034120"
